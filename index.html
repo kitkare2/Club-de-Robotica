@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Mi Página con Estilo</title>
+
+    <style>
+        body {
+            font-family: Arial;
+            text-align: center;
+            background-color: #f3f3f3;
+            padding: 40px;
+        }
+
+        h1 {
+            animation: aparecer 2s ease-in-out;
+            color: #333;
+        }
+
+        .img-container {
+            margin-top: 30px;
+        }
+
+        img {
+            width: 250px;
+            border-radius: 15px;
+            box-shadow: 0 0 15px rgba(0,0,0,0.3);
+            animation: flotando 3s infinite alternate ease-in-out;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(-20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes flotando {
+            from { transform: translateY(0); }
+            to { transform: translateY(-10px); }
+        }
+    </style>
+
+</head>
+<body>
+
+    <h1>Prueba de pagina  (kitkare)</h1>
+    <p>collage de fotos</p>
+    <a href="https://www.instagram.com/p/DSENbAgjDap/" target="_blank">
+    Visita mi Instagram
+    </a>
+
+
+    <div class="img-container">
+        <!-- Cambia "foto1.jpg" por el nombre de tus imágenes -->
+        <img src="foto1.jpg">
+        <img src="foto2.jpg">
+        <img src="foto3.jpg">
+    </div>
+
+</body>
+</html>
